@@ -17,7 +17,7 @@ opérations priment sur le coût du rendu d'un tableau.
 Utiliser Go, Bubble Tea v2 et Lip Gloss, avec des composants locaux ciblés.
 Le MVP n'a pas besoin d'ajouter Bubbles pour ses champs courts et tableaux.
 Épingler Bubble Tea v2.1.0, Lip Gloss v2.0.6 et le SDK Go officiel
-`github.com/moby/moby/client` v0.6.2. La CI utilise Go 1.27.2.
+`github.com/moby/moby/client` v0.6.2. La CI utilise Go 1.27.5.
 
 Conserver un seul processus, un état UI détenu par la boucle de messages et
 des opérations asynchrones annulables. Ajouter des interfaces uniquement aux

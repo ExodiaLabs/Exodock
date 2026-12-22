@@ -15,8 +15,8 @@ responsive keyboard-driven workflow.
 
 ## Development setup
 
-Use Go 1.27.2, the version pinned in CI; `go.mod` declares a Go 1.26 language
-version. A local Docker Engine is optional for unit and contract tests. Follow
+Use Go 1.27.5, the version pinned in CI. The `go.mod` minimum includes this
+security patch level. A local Docker Engine is optional for unit and contract tests. Follow
 [the development guide](docs/development.md) for CLI commands and integration
 test requirements.
 

@@ -7,7 +7,7 @@ yet.
 
 ## Requirements
 
-- Go 1.27.2, the version used by CI. The `go.mod` language version is 1.26.
+- Go 1.27.5, the version used by CI. The `go.mod` minimum is the same security-patched Go 1.27.5.
 - Make, for the convenience targets in the root `Makefile`.
 - Docker Engine only for real-daemon integration tests and interactive use.
 

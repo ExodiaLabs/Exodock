@@ -23,7 +23,7 @@ command palette show results as you type; one Enter opens the selection.
 
 ## Install the command
 
-Use Go 1.27.2 (the CI toolchain) and an interactive terminal of at least 60×18
+Use Go 1.27.5 (the CI toolchain) and an interactive terminal of at least 60×18
 cells. Docker is required for live mode; the sandbox works without it.
 
 ```sh
